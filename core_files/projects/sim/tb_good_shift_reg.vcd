@@ -1,0 +1,704 @@
+$date
+	Sat Apr  4 16:41:21 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module tb_good_shift_reg $end
+$var wire 1 ! dout $end
+$var reg 1 " clk $end
+$var reg 1 # d $end
+$var reg 1 $ reset $end
+$scope module uut $end
+$var wire 1 " clk $end
+$var wire 1 # d $end
+$var wire 1 $ reset $end
+$var wire 1 % q1 $end
+$var wire 1 ! dout $end
+$var wire 1 & _1_ $end
+$var wire 1 ' _0_ $end
+$scope module _2_ $end
+$var wire 1 $ A $end
+$var wire 1 ' Y $end
+$var real 1 ( \tphlh$A$Y $end
+$var real 1 ) \tplhl$A$Y $end
+$upscope $end
+$scope module _3_ $end
+$var wire 1 $ A $end
+$var wire 1 & Y $end
+$var real 1 * \tphlh$A$Y $end
+$var real 1 + \tplhl$A$Y $end
+$upscope $end
+$scope module _4_ $end
+$var wire 1 " CLK $end
+$var wire 1 , \D&S $end
+$var wire 1 - D_ $end
+$var wire 1 . I0_CLEAR $end
+$var wire 1 / I0_SET $end
+$var wire 1 0 I7_out $end
+$var wire 1 1 P0002 $end
+$var wire 1 2 P0003 $end
+$var wire 1 ! Q $end
+$var wire 1 ' R $end
+$var wire 1 3 S $end
+$var wire 1 4 \S&R $end
+$var wire 1 5 \~D&R $end
+$var wire 1 % D $end
+$var real 1 6 \thold_negedge$D$CLK $end
+$var real 1 7 \thold_posedge$D$CLK $end
+$var real 1 8 \tminpwh$CLK $end
+$var real 1 9 \tminpwl$CLK $end
+$var real 1 : \tminpwl$R $end
+$var real 1 ; \tminpwl$S $end
+$var real 1 < \tphhl$R$Q $end
+$var real 1 = \tphlh$S$Q $end
+$var real 1 > \tplhl$CLK$Q $end
+$var real 1 ? \tpllh$CLK$Q $end
+$var real 1 @ \tpllh$R$Q $end
+$var real 1 A \trec$R$CLK $end
+$var real 1 B \trec$R$S $end
+$var parameter 32 C \trec$S$CLK $end
+$var real 1 D \trec$S$R $end
+$var real 1 E \trem$R$CLK $end
+$var real 1 F \trem$S$CLK $end
+$var real 1 G \tsetup_negedge$D$CLK $end
+$var real 1 H \tsetup_posedge$D$CLK $end
+$var reg 1 I NOTIFIER $end
+$upscope $end
+$scope module _5_ $end
+$var wire 1 " CLK $end
+$var wire 1 # D $end
+$var wire 1 J \D&S $end
+$var wire 1 K D_ $end
+$var wire 1 L I0_CLEAR $end
+$var wire 1 M I0_SET $end
+$var wire 1 N I7_out $end
+$var wire 1 O P0002 $end
+$var wire 1 P P0003 $end
+$var wire 1 % Q $end
+$var wire 1 & R $end
+$var wire 1 Q S $end
+$var wire 1 R \S&R $end
+$var wire 1 S \~D&R $end
+$var real 1 T \thold_negedge$D$CLK $end
+$var real 1 U \thold_posedge$D$CLK $end
+$var real 1 V \tminpwh$CLK $end
+$var real 1 W \tminpwl$CLK $end
+$var real 1 X \tminpwl$R $end
+$var real 1 Y \tminpwl$S $end
+$var real 1 Z \tphhl$R$Q $end
+$var real 1 [ \tphlh$S$Q $end
+$var real 1 \ \tplhl$CLK$Q $end
+$var real 1 ] \tpllh$CLK$Q $end
+$var real 1 ^ \tpllh$R$Q $end
+$var real 1 _ \trec$R$CLK $end
+$var real 1 ` \trec$R$S $end
+$var parameter 32 a \trec$S$CLK $end
+$var real 1 b \trec$S$R $end
+$var real 1 c \trem$R$CLK $end
+$var real 1 d \trem$S$CLK $end
+$var real 1 e \tsetup_negedge$D$CLK $end
+$var real 1 f \tsetup_posedge$D$CLK $end
+$var reg 1 g NOTIFIER $end
+$upscope $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+r0.094 f
+r0.094 e
+r0.094 d
+r0.19 c
+r0.094 b
+b0 a
+r5.999999999999999e-08 `
+r-0.094 _
+r0.26 ^
+r0.39 ]
+r0.38 \
+r0.34 [
+r0.26 Z
+r0.2 Y
+r0.15 X
+r0.21 W
+r0.28 V
+r5.999999999999999e-08 U
+r5.8e-08 T
+r0.094 H
+r0.094 G
+r0.094 F
+r0.19 E
+r0.094 D
+b0 C
+r5.999999999999999e-08 B
+r-0.094 A
+r0.26 @
+r0.39 ?
+r0.38 >
+r0.34 =
+r0.26 <
+r0.2 ;
+r0.15 :
+r0.21 9
+r0.28 8
+r5.999999999999999e-08 7
+r5.8e-08 6
+r0.031 +
+r0.038 *
+r0.031 )
+r0.038 (
+$end
+#0
+$dumpvars
+xg
+0S
+0R
+1Q
+1P
+0O
+1N
+0M
+1L
+1K
+0J
+xI
+05
+04
+13
+12
+01
+10
+0/
+1.
+1-
+0,
+0'
+0&
+0%
+1$
+0#
+0"
+0!
+$end
+#20000
+1"
+#40000
+0"
+#60000
+1"
+#80000
+0"
+#100000
+1"
+#120000
+0"
+#140000
+1"
+#147000
+0.
+15
+14
+0L
+1S
+1R
+1'
+1&
+0$
+#160000
+0"
+#180000
+1"
+#200000
+0"
+#220000
+1"
+#223000
+0S
+0K
+1J
+0N
+1#
+#240000
+0"
+#260000
+05
+00
+1,
+0-
+1%
+1O
+0P
+1"
+#280000
+0"
+#300000
+1!
+11
+02
+1"
+#320000
+0"
+#340000
+1"
+#360000
+0"
+#380000
+1"
+#400000
+0"
+#420000
+1"
+#440000
+0"
+#446000
+1S
+1K
+0J
+1N
+0#
+#460000
+15
+10
+0,
+1-
+0%
+0O
+1P
+1"
+#480000
+0"
+#500000
+0!
+01
+12
+1"
+#520000
+0"
+#540000
+1"
+#560000
+0"
+#580000
+1"
+#600000
+0"
+#620000
+1"
+#640000
+0"
+#660000
+1"
+#669000
+0S
+0K
+1J
+0N
+1#
+#680000
+0"
+#700000
+05
+00
+1,
+0-
+1%
+1O
+0P
+1"
+#720000
+0"
+#740000
+1!
+11
+02
+1"
+#760000
+0"
+#780000
+1"
+#800000
+0"
+#820000
+1"
+#840000
+0"
+#860000
+1"
+#880000
+0"
+#892000
+1S
+1K
+0J
+1N
+0#
+#900000
+15
+10
+0,
+1-
+0%
+0O
+1P
+1"
+#920000
+0"
+#940000
+0!
+01
+12
+1"
+#960000
+0"
+#980000
+1"
+#1000000
+0"
+#1020000
+1"
+#1040000
+0"
+#1060000
+1"
+#1080000
+0"
+#1100000
+1"
+#1115000
+0S
+0K
+1J
+0N
+1#
+#1120000
+0"
+#1140000
+05
+00
+1,
+0-
+1%
+1O
+0P
+1"
+#1160000
+0"
+#1180000
+1!
+11
+02
+1"
+#1200000
+0"
+#1220000
+1"
+#1240000
+0"
+#1260000
+1"
+#1280000
+0"
+#1300000
+1"
+#1320000
+0"
+#1338000
+1S
+1K
+0J
+1N
+0#
+#1340000
+15
+10
+0,
+1-
+0%
+0O
+1P
+1"
+#1360000
+0"
+#1380000
+0!
+01
+12
+1"
+#1400000
+0"
+#1420000
+1"
+#1440000
+0"
+#1460000
+1"
+#1480000
+0"
+#1500000
+1"
+#1520000
+0"
+#1540000
+1"
+#1560000
+0"
+#1561000
+0S
+0K
+1J
+0N
+1#
+#1580000
+05
+00
+1,
+0-
+1%
+1O
+0P
+1"
+#1600000
+0"
+#1620000
+1!
+11
+02
+1"
+#1640000
+0"
+#1660000
+1"
+#1680000
+0"
+#1700000
+1"
+#1720000
+0"
+#1740000
+1"
+#1760000
+0"
+#1780000
+1"
+#1784000
+1S
+1K
+0J
+1N
+0#
+#1800000
+0"
+#1820000
+15
+10
+0,
+1-
+0%
+0O
+1P
+1"
+#1840000
+0"
+#1860000
+0!
+01
+12
+1"
+#1880000
+0"
+#1900000
+1"
+#1920000
+0"
+#1940000
+1"
+#1960000
+0"
+#1980000
+1"
+#2000000
+0"
+#2007000
+0S
+0K
+1J
+0N
+1#
+#2020000
+05
+00
+1,
+0-
+1%
+1O
+0P
+1"
+#2040000
+0"
+#2060000
+1!
+11
+02
+1"
+#2080000
+0"
+#2100000
+1"
+#2120000
+0"
+#2140000
+1"
+#2160000
+0"
+#2180000
+1"
+#2200000
+0"
+#2220000
+1"
+#2230000
+1S
+1K
+0J
+1N
+0#
+#2240000
+0"
+#2260000
+15
+10
+0,
+1-
+0%
+0O
+1P
+1"
+#2280000
+0"
+#2300000
+0!
+01
+12
+1"
+#2320000
+0"
+#2340000
+1"
+#2360000
+0"
+#2380000
+1"
+#2400000
+0"
+#2420000
+1"
+#2440000
+0"
+#2453000
+0S
+0K
+1J
+0N
+1#
+#2460000
+05
+00
+1,
+0-
+1%
+1O
+0P
+1"
+#2480000
+0"
+#2500000
+1!
+11
+02
+1"
+#2520000
+0"
+#2540000
+1"
+#2560000
+0"
+#2580000
+1"
+#2600000
+0"
+#2620000
+1"
+#2640000
+0"
+#2660000
+1"
+#2676000
+1S
+1K
+0J
+1N
+0#
+#2680000
+0"
+#2700000
+15
+10
+0,
+1-
+0%
+0O
+1P
+1"
+#2720000
+0"
+#2740000
+0!
+01
+12
+1"
+#2760000
+0"
+#2780000
+1"
+#2800000
+0"
+#2820000
+1"
+#2840000
+0"
+#2860000
+1"
+#2880000
+0"
+#2899000
+0S
+0K
+1J
+0N
+1#
+#2900000
+05
+00
+1,
+0-
+1%
+1O
+0P
+1"
+#2920000
+0"
+#2940000
+1!
+11
+02
+1"
+#2960000
+0"
+#2980000
+1"
+#3000000
+0"

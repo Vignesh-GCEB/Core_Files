@@ -1,0 +1,27 @@
+/**************************************************************************************************************************************
+                                                    Hardware Design Series 
+            Module Name :
+            
+            File Name   :
+
+            Description :
+
+            Engineer    :
+
+            History     :
+
+**************************************************************************************************************************************/
+`timescale 1ns/1ps
+
+module carry(
+);
+endmodule
+module sum(
+    input  wire i_a,
+    input  wire i_b,
+    input  wire i_cin,
+    output wire o_sum
+    );
+xor x1(o_sum,i_a,i_b,i_cin);
+endmodule
+
